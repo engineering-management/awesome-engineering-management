@@ -569,6 +569,7 @@
 | [Sprint Ledger](https://damyor.github.io/sprint-ledger-docs/) | Jira Cloud app: issues added to, removed from and carried over between sprints, as JQL functions and read-only fields |
 | [Weave](https://weaveos.com) | Engineering metrics from GitHub, GitLab, Bitbucket, Linear and Jira: code output, quality, review and DORA metrics, plus AI coding tool adoption and cost; free Starter plan |
 | [Aidealy](https://aidealy.ai) | Measures R&D productivity in the AI era, for engineers and AI agents: a productivity rank per engineer, code review work, how much of the code AI wrote (counted from Cursor and Claude Code records) and AI token cost per pull request. Connects to GitHub, GitLab, Bitbucket and Azure DevOps |
+| [Destiny Verify](https://github.com/karany97/destiny) | MIT 46-tool local CLI and stdio MCP server providing deterministic 36-month SaaS/API TCO consolidation modeling alongside offline GitHub Actions, MCP config, and SBOM/SLSA governance audits (`0` dependencies, `0` cloud upload). |
 
 ### Calendars
 
