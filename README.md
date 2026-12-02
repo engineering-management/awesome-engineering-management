@@ -201,6 +201,7 @@
 - [How to drive away your best engineers. | Hulacorn Blog](https://blog.hulacorn.com/2021/09/08/how-to-drive-away-your-best-engineers/)
 - [Hiring 101 – The Manager's Handbook](https://themanagershandbook.com/hiring-and-onboarding/hiring-101)
 - [Ask HN: How do small companies do recruitment? | Hacker News](https://news.ycombinator.com/item?id=30098607)
+- [Opus Technical Work Samples](https://github.com/ParseForge/opus-technical-work-samples) - Open-source runnable 60-minute technical assessments, automated graders, and scoring rubrics for GTM, RevOps, AI Ops, and Senior Full-Stack/DevOps roles
 
 ### Goal Setting
 
