@@ -495,6 +495,7 @@
 | [standup-raven](https://github.com/standup-raven/standup-raven) | A Mattermost plugin for communicating daily standups across teams |
 | [Eodly](https://eodly.io) | Async daily check-ins in Slack, Telegram or Discord, compared with GitHub and Linear activity. |
 | [Opitor daily standup template](https://opitor.com/tools/daily-standup-template) | Free written standup template: what you finished, what you will finish today, and who can unblock you. No account needed. |
+| [Standup Tools](https://standup.tools/) | Shared speaker queue for live standups, with optional Linear or ClickUp tasks for each speaker. |
 
 ### Documentation / Knowledge Management
 
