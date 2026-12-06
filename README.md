@@ -697,6 +697,7 @@
 | [Leadership in Tech](https://leadershipintech.com/) | A curated weekly newsletter for tech leaders. |
 | [The Leadership Library](https://mutaafaziz.com/library/) | Engineering leadership book notes: labelled summaries of The Manager's Path, An Elegant Puzzle, Peopleware, Accelerate and more, with an engineering manager's reflections |
 | [You're Measuring AI Spend, Not AI Value](https://sawinyh.com/blog/measuring-ai-spend-not-value/) | On governing AI dev-tool spend: proposes cost-per-verified-outcome (CPVO) plus review-tax and verified-share as a team-level dashboard, instead of leaning on velocity or lines-of-code. |
+| [tinyteams.ru](https://tinyteams.ru/) | Independent media (in Russian) on the tiny teams approach: small product teams working with AI agents. Includes a step-by-step course on running a small team from scratch. |
 
 ## Related Awesome Lists
 
