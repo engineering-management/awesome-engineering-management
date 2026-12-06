@@ -289,6 +289,7 @@
 ### Capacity Planning
 
 - [Wikipedia](https://en.wikipedia.org/wiki/Capacity_planning)
+- [Platform team business case: capacity and payback sheets](https://www.marian.coach/blog/platform-team-business-case/)
 - Templates
   - [CDC](https://www2.cdc.gov/cdcup/library/templates/cdc_up_capacity_planning_template.doc)
   - [Atlassian](https://www.atlassian.com/software/confluence/templates/capacity-planning)
@@ -349,6 +350,7 @@
 ### ADR: Architecture Decision Record
 
 - [Process](https://github.com/joelparkerhenderson/architecture-decision-record)
+- [Machine-readable format](https://github.com/reasoning-formats/reasoning-formats)
 - Templates
   - [Atlassian](https://www.atlassian.com/software/confluence/templates/decision)
 
@@ -394,6 +396,8 @@
   - [Slack bot](https://github.com/nateyolles/slack-pokerbot)
   - [Storyplan for slack](https://www.storyplan.io/)
   - [Android app](https://play.google.com/store/apps/details?id=com.vvkra.planningpoker&hl=en_US&gl=US)
+  - [Paceflow Scrum Poker](https://www.paceflow.io/scrum-poker) - Free online planning poker for estimating sprint work with live team voting.
+  - [Flowboards for Azure DevOps](https://flowboards.dev/)
 
 ### Other Documents
 
@@ -447,6 +451,7 @@
 
 | Link | Description |
 | --- | --- |
+| [Orbit by Noveum](https://orbit.noveum.ai) | Free, open-source issue and project management with sprints, collaborative docs and workspace-scoped OAuth MCP access. |
 | [OpenProject](https://github.com/opf/openproject) | OpenProject is the leading open source project management software. |
 | [taiga.io](https://github.com/taigaio) | Your Agile, Free and Open Source Project Management Tool |
 | [Redmine](https://www.redmine.org/) | Redmine is a flexible project management web application. |
@@ -466,6 +471,7 @@
 | [Project Manager](https://www.projectmanager.com/) | Project Management Software for Professionals |
 | [Taskade](https://taskade.com) | AI-native workspace for teams — tasks, docs, mind maps, AI agents, and real-time collaboration. |
 | [Mainline](https://mainline.dev) | Story mapping with built-in delivery flow tracking and feature flag inventory. |
+| [Tale](https://tale.dev) | Open-source project workspace for teams and AI agents to share project tasks, context, files, and reviewed deliverables. |
 
 ### Boards
 
@@ -487,6 +493,8 @@
 | [scrumbot](https://github.com/redsift/scrumbot) | Slack bot for standup meetings |
 | [slack-standup-bot](https://github.com/colestrode/slack-standup-bot) | Daily, weekly, whenever standup bot for Slack |
 | [standup-raven](https://github.com/standup-raven/standup-raven) | A Mattermost plugin for communicating daily standups across teams |
+| [Eodly](https://eodly.io) | Async daily check-ins in Slack, Telegram or Discord, compared with GitHub and Linear activity. |
+| [Opitor daily standup template](https://opitor.com/tools/daily-standup-template) | Free written standup template: what you finished, what you will finish today, and who can unblock you. No account needed. |
 
 ### Documentation / Knowledge Management
 
@@ -530,6 +538,7 @@
 | [Evolution](https://help.gnome.org/users/evolution/stable/) | Evolution is a fully-featured open source groupware application |
 | [Microsoft Office Outlook](https://office.microsoft.com/outlook) | Outlook is a personal information manager that lets you manage your e-mail, calendar, contacts, and tasks. |
 | [Freeter](https://freeter.io/) | Free and Open Source app to gather all messaging, emailing and other web app accounts in one organized place. |
+| [EpicMail](https://epicmail.org/) | A unified inbox for Gmail, Outlook, Yahoo, iCloud, IMAP, and POP3, with browser and Android clients. |
 
 ### Diagramming & Designing
 
@@ -543,6 +552,8 @@
 | [Figma](https://www.figma.com/) | Figma brings your teams together to design better products from start to finish. |
 | [Zeplin](https://zeplin.io/) | Deliver on the promise of design |
 | [Excalidraw](https://plus.excalidraw.com/) | Online Whiteboard made simple. Free & Open source. No account is needed |
+| [flow-chart.io](https://flow-chart.io) | AI diagram generator that produces fully editable C4 architecture, BPMN, cloud architecture, and DevOps pipeline diagrams from plain-language prompts. |
+| [Squado](https://squado.io) | Live org canvas for engineering teams: squads, tribes and alliances with the people on them, plus cost per squad, OKRs and ceremony conflicts. |
 
 ### Metrics
 
@@ -555,6 +566,9 @@
 | [pandas_agile_metrics](https://github.com/rnwolf/pandas_agile_metrics) | Actionable Agile metrics analysis tool kit based on Python |
 | [aafmp](https://savannah.nongnu.org/projects/aamfp) | a simple personal kanban metrics spreadsheet |
 | [jira-agile-velocity](https://github.com/Fgerthoffert/jira-agile-velocity) | Connect to Jira REST API to collect completed story points, calculate weekly velocity, and estimate completion date |
+| [Sprint Ledger](https://damyor.github.io/sprint-ledger-docs/) | Jira Cloud app: issues added to, removed from and carried over between sprints, as JQL functions and read-only fields |
+| [Weave](https://weaveos.com) | Engineering metrics from GitHub, GitLab, Bitbucket, Linear and Jira: code output, quality, review and DORA metrics, plus AI coding tool adoption and cost; free Starter plan |
+| [Aidealy](https://aidealy.ai) | Measures R&D productivity in the AI era, for engineers and AI agents: a productivity rank per engineer, code review work, how much of the code AI wrote (counted from Cursor and Claude Code records) and AI token cost per pull request. Connects to GitHub, GitLab, Bitbucket and Azure DevOps |
 
 ### Calendars
 
@@ -578,6 +592,7 @@
 | [gnome-pomodoro](https://github.com/gnome-pomodoro/gnome-pomodoro) | A time management utility for GNOME based on the pomodoro technique! |
 | [Goodtime](https://github.com/adrcotfas/Goodtime) | productivity app for Android |
 | [Yellow Tomato](https://productive.fish/pomodoro-timer/) | Simple Pomodoro timer for concentration at work |
+| [Kiri](https://project-kiri.com/) | Focus timer and task list in one browser tab, with background sounds and the countdown in the tab title |
 
 ### Code Hosting
 
@@ -672,6 +687,7 @@
 | [AI Interview Coach](https://em-tools.io/interview-prep) | Voice-based AI behavioral interview practice for engineering managers and software engineers |
 | [Blog for Engineering Managers](https://blog4ems.com) | Practical guidance, templates, and resources for engineering managers |
 | [Leadership in Tech](https://leadershipintech.com/) | A curated weekly newsletter for tech leaders. |
+| [The Leadership Library](https://mutaafaziz.com/library/) | Engineering leadership book notes: labelled summaries of The Manager's Path, An Elegant Puzzle, Peopleware, Accelerate and more, with an engineering manager's reflections |
 | [You're Measuring AI Spend, Not AI Value](https://sawinyh.com/blog/measuring-ai-spend-not-value/) | On governing AI dev-tool spend: proposes cost-per-verified-outcome (CPVO) plus review-tax and verified-share as a team-level dashboard, instead of leaning on velocity or lines-of-code. |
 
 ## Related Awesome Lists
