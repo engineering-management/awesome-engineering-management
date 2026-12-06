@@ -569,6 +569,7 @@
 | [Sprint Ledger](https://damyor.github.io/sprint-ledger-docs/) | Jira Cloud app: issues added to, removed from and carried over between sprints, as JQL functions and read-only fields |
 | [Weave](https://weaveos.com) | Engineering metrics from GitHub, GitLab, Bitbucket, Linear and Jira: code output, quality, review and DORA metrics, plus AI coding tool adoption and cost; free Starter plan |
 | [Aidealy](https://aidealy.ai) | Measures R&D productivity in the AI era, for engineers and AI agents: a productivity rank per engineer, code review work, how much of the code AI wrote (counted from Cursor and Claude Code records) and AI token cost per pull request. Connects to GitHub, GitLab, Bitbucket and Azure DevOps |
+| [Caprock Teams](https://caprock.dev/teams/?ref=eng-lead) | A server your company runs in its own network. It records what each developer's coding agents did and what they cost per pull request. Free for 30 days with your team. |
 
 ### Calendars
 
