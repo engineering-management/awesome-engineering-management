@@ -223,6 +223,7 @@
 - [The Product Tree Prioritization Framework | Overview](https://www.productplan.com/glossary/product-tree/)
 - [Value vs. Complexity Prioritization Model | Definition and Overview](https://www.productplan.com/glossary/value-vs-complexity/)
 - [Weighted Scoring | Definition and Overview](https://www.productplan.com/glossary/weighted-scoring/)
+- [How to prioritize engineering investments by revenue at risk | Lead with Luke](https://leadwithluke.com/articles/count-arr-not-tickets/)
 
 ### Collaboration
 
