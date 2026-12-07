@@ -163,6 +163,7 @@
 - [How to Have Effective 1-on-1 Meetings With Your Direct Reports](https://www.radicalcandor.com/blog/effective-one-on-ones/)
 - [How to Run Exceptional One-on-Ones | by Dave Bailey | The Founder Coach Blog](https://medium.dave-bailey.com/how-to-run-exceptional-one-on-ones-7cf9f22fce6e?gi=6e2f61047c10)
 - [One-on-ones are my most valuable meetings; here’s how I run them | by Mathilde Collin | The Startup | Medium](https://medium.com/swlh/one-on-ones-are-my-most-valuable-meetings-heres-how-i-run-them-d9ae7c64dade)
+- [One-on-one notebook | RoyGroundUp](https://roygroundup.com/tools/one-on-one-agenda) - Free agenda and notes for recurring 1:1s, with a PDF export; works without an account.
 
 ### Building credibility
 
@@ -331,6 +332,7 @@
 
 - [Wikipedia](https://en.wikipedia.org/wiki/SMART_criteria)
 - [Atlassian](https://www.atlassian.com/blog/productivity/how-to-write-smart-goals)
+- [SMART goal builder | RoyGroundUp](https://roygroundup.com/tools/smart-goal-builder) - Free tool that turns a vague goal into a SMART goal with checks, milestones and a first step; works without an account.
 - Templates
   - [Atlassian](https://www.atlassian.com/software/confluence/templates/goals-signals-measures)
   - [Miro](https://miro.com/templates/smart-goals/)
