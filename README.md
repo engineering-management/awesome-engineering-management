@@ -203,6 +203,7 @@
 - [Hiring 101 – The Manager's Handbook](https://themanagershandbook.com/hiring-and-onboarding/hiring-101)
 - [Ask HN: How do small companies do recruitment? | Hacker News](https://news.ycombinator.com/item?id=30098607)
 - [Opus Technical Work Samples](https://github.com/ParseForge/opus-technical-work-samples) - Open-source runnable 60-minute technical assessments, automated graders, and scoring rubrics for GTM, RevOps, AI Ops, and Senior Full-Stack/DevOps roles
+- [Global Engineering Relocation & Salary Parity Dataset (2026)](https://github.com/Tivrin/global-relocation-and-salary-parity-2026) - Open CC-BY-4.0 dataset comparing engineering salaries across 21 global hubs, purchasing-power parity, net take-home tax rates, and visa sponsorship benchmarks
 
 ### Goal Setting
 
