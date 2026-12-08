@@ -514,6 +514,7 @@
 | [Instiki](https://github.com/parasew/instiki) |  Basic wiki clone so pretty and easy to set up, you’ll wonder if it’s really a wiki.  |
 | [Nuclino](https://www.nuclino.com) | A lightweight and collaborative wiki for all your team's knowledge, docs, and notes. |
 | [Slite](https://slite.com) | The perfect communication tool for remote teams |
+| [Devplan (devplan.com)](https://devplan.com) | Product memory for AI agents: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source. Hosted remote MCP server for Claude, ChatGPT, Grok or any MCP client. |
 
 ### Communication
 
