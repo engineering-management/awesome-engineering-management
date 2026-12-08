@@ -163,6 +163,7 @@
 - [How to Have Effective 1-on-1 Meetings With Your Direct Reports](https://www.radicalcandor.com/blog/effective-one-on-ones/)
 - [How to Run Exceptional One-on-Ones | by Dave Bailey | The Founder Coach Blog](https://medium.dave-bailey.com/how-to-run-exceptional-one-on-ones-7cf9f22fce6e?gi=6e2f61047c10)
 - [One-on-ones are my most valuable meetings; here’s how I run them | by Mathilde Collin | The Startup | Medium](https://medium.com/swlh/one-on-ones-are-my-most-valuable-meetings-heres-how-i-run-them-d9ae7c64dade)
+- [One-on-one notebook | RoyGroundUp](https://roygroundup.com/tools/one-on-one-agenda) - Free agenda and notes for recurring 1:1s, with a PDF export; works without an account.
 
 ### Building credibility
 
@@ -201,6 +202,7 @@
 - [How to drive away your best engineers. | Hulacorn Blog](https://blog.hulacorn.com/2021/09/08/how-to-drive-away-your-best-engineers/)
 - [Hiring 101 – The Manager's Handbook](https://themanagershandbook.com/hiring-and-onboarding/hiring-101)
 - [Ask HN: How do small companies do recruitment? | Hacker News](https://news.ycombinator.com/item?id=30098607)
+- [Opus Technical Work Samples](https://github.com/ParseForge/opus-technical-work-samples) - Open-source runnable 60-minute technical assessments, automated graders, and scoring rubrics for GTM, RevOps, AI Ops, and Senior Full-Stack/DevOps roles
 
 ### Goal Setting
 
@@ -223,6 +225,7 @@
 - [The Product Tree Prioritization Framework | Overview](https://www.productplan.com/glossary/product-tree/)
 - [Value vs. Complexity Prioritization Model | Definition and Overview](https://www.productplan.com/glossary/value-vs-complexity/)
 - [Weighted Scoring | Definition and Overview](https://www.productplan.com/glossary/weighted-scoring/)
+- [How to prioritize engineering investments by revenue at risk | Lead with Luke](https://leadwithluke.com/articles/count-arr-not-tickets/)
 
 ### Collaboration
 
@@ -329,6 +332,7 @@
 
 - [Wikipedia](https://en.wikipedia.org/wiki/SMART_criteria)
 - [Atlassian](https://www.atlassian.com/blog/productivity/how-to-write-smart-goals)
+- [SMART goal builder | RoyGroundUp](https://roygroundup.com/tools/smart-goal-builder) - Free tool that turns a vague goal into a SMART goal with checks, milestones and a first step; works without an account.
 - Templates
   - [Atlassian](https://www.atlassian.com/software/confluence/templates/goals-signals-measures)
   - [Miro](https://miro.com/templates/smart-goals/)
@@ -495,6 +499,7 @@
 | [standup-raven](https://github.com/standup-raven/standup-raven) | A Mattermost plugin for communicating daily standups across teams |
 | [Eodly](https://eodly.io) | Async daily check-ins in Slack, Telegram or Discord, compared with GitHub and Linear activity. |
 | [Opitor daily standup template](https://opitor.com/tools/daily-standup-template) | Free written standup template: what you finished, what you will finish today, and who can unblock you. No account needed. |
+| [Standup Tools](https://standup.tools/) | Shared speaker queue for live standups, with optional Linear or ClickUp tasks for each speaker. |
 
 ### Documentation / Knowledge Management
 
@@ -569,7 +574,8 @@
 | [Sprint Ledger](https://damyor.github.io/sprint-ledger-docs/) | Jira Cloud app: issues added to, removed from and carried over between sprints, as JQL functions and read-only fields |
 | [Weave](https://weaveos.com) | Engineering metrics from GitHub, GitLab, Bitbucket, Linear and Jira: code output, quality, review and DORA metrics, plus AI coding tool adoption and cost; free Starter plan |
 | [Aidealy](https://aidealy.ai) | Measures R&D productivity in the AI era, for engineers and AI agents: a productivity rank per engineer, code review work, how much of the code AI wrote (counted from Cursor and Claude Code records) and AI token cost per pull request. Connects to GitHub, GitLab, Bitbucket and Azure DevOps |
-| [Caprock Teams](https://caprock.dev/teams/?ref=eng-lead) | A server your company runs in its own network. It records what each developer's coding agents did and what they cost per pull request. Free for 30 days with your team. |
+| [GitGrit](https://gitgrit.dev) | Engineering standards as code: Python checks run on every repository in GitHub and GitLab, with a score and badge per project, so leaders can see the standards hold across all teams; open source (MIT), free plan |
+| [Caprock Teams](https://caprock.dev/for-eng-managers/) | A server your company runs in its own network. It records what each developer's coding agents did and what they cost per pull request. |
 
 ### Calendars
 
@@ -581,6 +587,7 @@
 | [Calendly](https://calendly.com/) | Calendly is your hub for scheduling meetings professionally and efficiently, eliminating the hassle of back-and-forth emails so you can get back to work. |
 | [Appoint.ly](https://appoint.ly/) | Appointment scheduling software helps to book 1-on-1 meetings with people all over the world, avoid double booking and save time! |
 | [Zeeg](https://zeeg.me/) | Your smart business card! An advanced scheduling assistant with your own beautiful minimal website. Your Zeeg link is the only link you really need! |
+| [Greetigo](https://greetigo.com/employee-birthday-tracker) | Keeps a team's birthdays and work anniversaries and emails the manager the day before and on the day, with a message ready |
 
 ### Time Management
 
@@ -634,6 +641,7 @@
 | [awesome-courses](https://github.com/prakhar1989/awesome-courses) | List of awesome university courses for learning Computer Science! |
 | [awesome-testing-courses](https://github.com/upgundecha/awesome-testing-courses) | A curated list of awesome online courses and tutorials on software testing, test automation and more. |
 | [System design primer](https://github.com/donnemartin/system-design-primer) | Learn how to design large-scale systems. Prep for the system design interview. Includes Anki flashcards. |
+| [DiffDojo](https://app.diffdojo.com/teams) | Code review practice for engineering teams: developers review realistic AI-written pull requests with known issues, and the lead sees which bug classes the whole team misses. Free tier, 30-day team pilot. |
 
 
 
@@ -689,6 +697,8 @@
 | [Blog for Engineering Managers](https://blog4ems.com) | Practical guidance, templates, and resources for engineering managers |
 | [Leadership in Tech](https://leadershipintech.com/) | A curated weekly newsletter for tech leaders. |
 | [The Leadership Library](https://mutaafaziz.com/library/) | Engineering leadership book notes: labelled summaries of The Manager's Path, An Elegant Puzzle, Peopleware, Accelerate and more, with an engineering manager's reflections |
+| [You're Measuring AI Spend, Not AI Value](https://sawinyh.com/blog/measuring-ai-spend-not-value/) | On governing AI dev-tool spend: proposes cost-per-verified-outcome (CPVO) plus review-tax and verified-share as a team-level dashboard, instead of leaning on velocity or lines-of-code. |
+| [tinyteams.ru](https://tinyteams.ru/) | Independent media (in Russian) on the tiny teams approach: small product teams working with AI agents. Includes a step-by-step course on running a small team from scratch. |
 
 ## Related Awesome Lists
 
