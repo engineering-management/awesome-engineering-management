@@ -575,6 +575,7 @@
 | [Weave](https://weaveos.com) | Engineering metrics from GitHub, GitLab, Bitbucket, Linear and Jira: code output, quality, review and DORA metrics, plus AI coding tool adoption and cost; free Starter plan |
 | [Aidealy](https://aidealy.ai) | Measures R&D productivity in the AI era, for engineers and AI agents: a productivity rank per engineer, code review work, how much of the code AI wrote (counted from Cursor and Claude Code records) and AI token cost per pull request. Connects to GitHub, GitLab, Bitbucket and Azure DevOps |
 | [GitGrit](https://gitgrit.dev) | Engineering standards as code: Python checks run on every repository in GitHub and GitLab, with a score and badge per project, so leaders can see the standards hold across all teams; open source (MIT), free plan |
+| [RepoDoctor](https://github.com/Feynman-13/repo-doctor) | Repository health scores and badges across documentation, automation, testing, dependencies, security, activity and hygiene, so engineering leaders can track standards with an MIT-licensed CLI and GitHub Action |
 
 ### Calendars
 
