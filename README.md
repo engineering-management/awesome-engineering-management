@@ -575,6 +575,7 @@
 | [Weave](https://weaveos.com) | Engineering metrics from GitHub, GitLab, Bitbucket, Linear and Jira: code output, quality, review and DORA metrics, plus AI coding tool adoption and cost; free Starter plan |
 | [Aidealy](https://aidealy.ai) | Measures R&D productivity in the AI era, for engineers and AI agents: a productivity rank per engineer, code review work, how much of the code AI wrote (counted from Cursor and Claude Code records) and AI token cost per pull request. Connects to GitHub, GitLab, Bitbucket and Azure DevOps |
 | [GitGrit](https://gitgrit.dev) | Engineering standards as code: Python checks run on every repository in GitHub and GitLab, with a score and badge per project, so leaders can see the standards hold across all teams; open source (MIT), free plan |
+| [PullPro](https://pullpro.dev) | Coordinates GitHub pull request reviews in Slack: posts each PR to the right team's channel once its checks pass, lets a teammate claim it in one click, nudges when it stalls, and sends each team a weekly report with time to first review and how many merges had a human review; free plan |
 
 ### Calendars
 
