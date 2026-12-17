@@ -347,6 +347,7 @@
 
 ### Launch Plan
 
+- [IT project worked examples](https://github.com/illyria-engine/it-project-worked-examples) - Free filled-in cutover runbooks, go/no-go checklists and hypercare trackers for IT go-lives, as Markdown and CSV.
 - Templates
   - [Atlassian](https://www.atlassian.com/software/confluence/templates/product-launch)
   - [Asana](https://asana.com/templates/for/marketing/product-marketing-launch)
