@@ -671,6 +671,7 @@
 - [Ace Manager Job Interview & Career (Engineering Tech & Other - Udemy](https://www.udemy.com/course/acemanager/)
 - [Practical Team Management for Software Engineers - PluralSight](https://www.pluralsight.com/courses/practical-team-management-software-engineers)
 - [TutorialSearch](https://tutorialsearch.io/browse/ai-machine-learning/data-engineering) - Free cross-platform search engine indexing 50,000+ tutorials from Udemy, Skillshare, Pluralsight, and other major learning platforms across 45+ categories.
+- [Agile vs Waterfall: How to Choose the Right Approach for Your Project - pmclub](https://p3express.com/courses/agile-vs-waterfall/) - Free, text-based course (2 hours) on choosing between a predictive (Waterfall) and an agile approach for each project, and on managing several projects at once when they follow different approaches, with a certificate for passing the final test.
 
 ## Podcasts
 
