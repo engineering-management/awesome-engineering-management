@@ -242,6 +242,7 @@
 - [How to Resolve Disputes - A Guide for Managers | by Teuta Rechi | Adeva](https://adevait.com/leadership/conflict-resolution-in-the-workplace)
 - [Ask HN: How do you handle conflicts with your peers? | Hacker News](https://news.ycombinator.com/item?id=22074357)
 - [Techniques for conflict management as an Engineering Manager | Jumpstart](https://medium.com/jump-start/diversity-inclusion-and-managing-conflict-as-an-engineering-manager-techniques-1c49c33f931b)
+- [Conflict style test | cv.cm](https://cv.cm/en/tests/conflict-style/) - 20 statements that show which of the five Thomas-Kilmann styles someone defaults to, and when each one helps or hurts.
 
 ### Performance Management
 
