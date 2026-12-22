@@ -514,6 +514,7 @@
 | [Instiki](https://github.com/parasew/instiki) |  Basic wiki clone so pretty and easy to set up, you’ll wonder if it’s really a wiki.  |
 | [Nuclino](https://www.nuclino.com) | A lightweight and collaborative wiki for all your team's knowledge, docs, and notes. |
 | [Slite](https://slite.com) | The perfect communication tool for remote teams |
+| [Lansy Notetaker](https://lansy.ai/desk) | Records calls on Mac and Windows without a bot joining and writes up decisions, task owners and deadlines. |
 
 ### Communication
 
