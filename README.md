@@ -278,6 +278,7 @@
   - [CDC](https://www2.cdc.gov/cdcup/library/templates/cdc_up_project_management_plan_template.doc)
   - [Atlassian](https://www.atlassian.com/software/confluence/templates/project-plan)
   - [PMI](https://www.projectmanagement.com/contentPages/projectPlan.cfm?ID=121789&thisPageURL=/project-plans/121789/Software-Development-Project-Plan#_=_)
+- [ProjectManagementSoftware.app](https://projectmanagementsoftware.app/) - Independent directory comparing 30 commercial and open-source project management apps with 18 head-to-head comparisons, an app finder, and a seat cost calculator
 
 ### Work breakdown structure
 
