@@ -185,6 +185,7 @@
 - [Engineering Roadmap](https://nimblehq.co/compass/team/engineering/roadmap/)
 - [How to Create an Engineering Roadmap | Step-by-Step Guide](https://www.productplan.com/learn/engineering-roadmap/)
 - [Why long-term plans don't work and how to fix them](https://lucasfcosta.com/2022/07/15/long-term-plans-dont-work.html)
+- [Feedvote](https://feedvote.app) - Public product roadmaps, customer feedback boards, and changelogs synced two-way with GitHub, Linear, and Jira.
 
 ### Motivating teams
 
