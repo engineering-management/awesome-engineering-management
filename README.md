@@ -708,6 +708,7 @@
 | [You're Measuring AI Spend, Not AI Value](https://sawinyh.com/blog/measuring-ai-spend-not-value/) | On governing AI dev-tool spend: proposes cost-per-verified-outcome (CPVO) plus review-tax and verified-share as a team-level dashboard, instead of leaning on velocity or lines-of-code. |
 | [tinyteams.ru](https://tinyteams.ru/) | Independent media (in Russian) on the tiny teams approach: small product teams working with AI agents. Includes a step-by-step course on running a small team from scratch. |
 | [Small-Team Engineering Handbook](https://github.com/Abhinav1299dev/Engineering-handbook) | Rules and copy-ready templates for teams of 3–10 engineers with no QA, DevOps or PM: branching, reviews, testing without QA, releases and rollback, incidents, security basics, and version control for low-code platforms (n8n, Zoho Creator). CC BY 4.0. |
+| [Engineering manager salaries (Jobs Every Hour)](https://jobseveryhour.com/salaries/engineering-manager/) | What engineering manager jobs pay, counted from employers' job postings |
 
 ## Related Awesome Lists
 
