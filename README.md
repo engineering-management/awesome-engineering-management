@@ -476,6 +476,7 @@
 | [Taskade](https://taskade.com) | AI-native workspace for teams — tasks, docs, mind maps, AI agents, and real-time collaboration. |
 | [Mainline](https://mainline.dev) | Story mapping with built-in delivery flow tracking and feature flag inventory. |
 | [Tale](https://tale.dev) | Open-source project workspace for teams and AI agents to share project tasks, context, files, and reviewed deliverables. |
+| [YYLO Ledger](https://github.com/yylo-dev/yylo-ledger) | Git-native task and record store with a shell-friendly CLI for developers and coding-agent workflows — reviewable current state, append-only history, and dependency-aware work. |
 
 ### Boards
 
