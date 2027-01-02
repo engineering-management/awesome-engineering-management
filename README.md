@@ -165,6 +165,7 @@
 - [One-on-ones are my most valuable meetings; here’s how I run them | by Mathilde Collin | The Startup | Medium](https://medium.com/swlh/one-on-ones-are-my-most-valuable-meetings-heres-how-i-run-them-d9ae7c64dade)
 - [One-on-one notebook | RoyGroundUp](https://roygroundup.com/tools/one-on-one-agenda) - Free agenda and notes for recurring 1:1s, with a PDF export; works without an account.
 - [One-on-one meeting template | Dutify Hub](https://hub.dutify.ai/one-on-one-meeting-template/) - Free Markdown template for recurring 1:1s: check-in, priorities, blockers, feedback, growth and action items; copy or download, no sign-up.
+- [One-on-one meeting template | Lead with Intent](https://leadwithintent.ro/en/one-on-one-meeting-template) - Six 30-minute agendas, one for each situation, such as someone who always says "I'm fine" or someone whose results have dropped; free, works without an account.
 
 ### Building credibility
 
