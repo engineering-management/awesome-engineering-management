@@ -578,6 +578,7 @@
 | [Aidealy](https://aidealy.ai) | Measures R&D productivity in the AI era, for engineers and AI agents: a productivity rank per engineer, code review work, how much of the code AI wrote (counted from Cursor and Claude Code records) and AI token cost per pull request. Connects to GitHub, GitLab, Bitbucket and Azure DevOps |
 | [GitGrit](https://gitgrit.dev) | Engineering standards as code: Python checks run on every repository in GitHub and GitLab, with a score and badge per project, so leaders can see the standards hold across all teams; open source (MIT), free plan |
 | [Caprock Teams](https://caprock.dev/for-eng-managers/) | A server your company runs in its own network. It records what each developer's coding agents did and what they cost per pull request. |
+| [Pull request size checker](https://eli5bot.com/tools/pr-size-checker/) | How many lines a GitHub pull request really asks a reviewer to read, with lockfiles and generated files left out, a careful review time based on published review-rate research, and the files to open first; free, runs in the browser |
 
 ### Calendars
 
