@@ -520,6 +520,7 @@
 | [Nuclino](https://www.nuclino.com) | A lightweight and collaborative wiki for all your team's knowledge, docs, and notes. |
 | [Slite](https://slite.com) | The perfect communication tool for remote teams |
 | [Devplan (devplan.com)](https://devplan.com) | Product memory for AI agents: what customers asked for, what the team decided and what actually shipped, with every answer traced to its source. Hosted remote MCP server for Claude, ChatGPT, Grok or any MCP client. |
+| [Lansy Notetaker](https://lansy.ai/desk) | Records calls on Mac and Windows without a bot joining and writes up decisions, task owners and deadlines. |
 
 ### Communication
 
