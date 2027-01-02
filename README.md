@@ -484,6 +484,7 @@
 | [Mainline](https://mainline.dev) | Story mapping with built-in delivery flow tracking and feature flag inventory. |
 | [Tale](https://tale.dev) | Open-source project workspace for teams and AI agents to share project tasks, context, files, and reviewed deliverables. |
 | [YYLO Ledger](https://github.com/yylo-dev/yylo-ledger) | Git-native task and record store with a shell-friendly CLI for developers and coding-agent workflows — reviewable current state, append-only history, and dependency-aware work. |
+| [DooTask](https://github.com/kuaifan/dootask) | Open-source self-hosted team workspace with Kanban, Gantt charts, encrypted team chat, collaborative docs, mind maps, and MCP workflows (AGPL-3.0, [demo](https://demo.dootask.com)). |
 
 ### Boards
 
