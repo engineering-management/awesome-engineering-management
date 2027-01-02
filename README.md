@@ -580,6 +580,7 @@
 | [Caprock Teams](https://caprock.dev/for-eng-managers/) | A server your company runs in its own network. It records what each developer's coding agents did and what they cost per pull request. |
 | [Pull request size checker](https://eli5bot.com/tools/pr-size-checker/) | How many lines a GitHub pull request really asks a reviewer to read, with lockfiles and generated files left out, a careful review time based on published review-rate research, and the files to open first; free, runs in the browser |
 | [RepoDoctor](https://github.com/Feynman-13/repo-doctor) | Repository health scores and badges across documentation, automation, testing, dependencies, security, activity and hygiene, so engineering leaders can track standards with an MIT-licensed CLI and GitHub Action |
+| [PullPro](https://pullpro.dev) | Coordinates GitHub pull request reviews in Slack: posts each PR to the right team's channel once its checks pass, lets a teammate claim it in one click, nudges when it stalls, and sends each team a weekly report with time to first review and how many merges had a human review |
 
 ### Calendars
 
